@@ -1,0 +1,3 @@
+this is file 1 authorized modification (Test_1)
+this is a modification of text will be authoized (Test_2)
+we have deleted file3.py to test the alert when a file is deleted (Test_6)
